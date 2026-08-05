@@ -102,7 +102,7 @@ class JannatulSadia:
 
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jannatulsadia&bg_color=0d1117&color=00ffe7&line=00ffe7&point=ff3366&area=true&area_color=00ffe7&hide_border=true&custom_title=Sadia%27s%20Contribution%20Graph" width="100%" alt="Sadia's Contribution Graph"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=jannatulsadia&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ffe7&icon_color=ff3366&text_color=aaaaaa&show_icons=true" width="80%" alt="Sadia's GitHub Stats"/>
 </div>
 
 
@@ -116,7 +116,7 @@ class JannatulSadia:
 | Project | Tech | Description |
 |---------|------|-------------|
 | [📁 job-portal-mvc](https://github.com/jannatulsadia/job-portal-mvc) | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) | A job portal built with MVC architecture |
-| [📁 Beans-Leaf-Disease-Classification](https://github.com/jannatulsadia/Beans-Leaf-Disease-Classification) | ![MD](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white) | My GitHub profile README |
+| [📁 Beans-Leaf-Disease-Classification](https://github.com/jannatulsadia/Beans-Leaf-Disease-Classification) | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | My GitHub profile README |
 
 </div>
 
