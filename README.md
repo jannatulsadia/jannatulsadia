@@ -1,19 +1,19 @@
 <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=Jannatul%20Sadia&fontSize=60&color=0:0a0a0a,50:1a1a2e,100:0a0a0a&fontColor=00ffe7&stroke=00ffe7&strokeWidth=2&animation=fadeIn&desc=Cybersecurity%20Analyst%20%7C%20Developer%20%7C%20Graphic%20Designer&descAlignY=75&descSize=16&descFontColor=aaaaaa" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=Jannatul%20Sadia&fontSize=60&color=0:0a0a0a,50:1a1a2e,100:0a0a0a&fontColor=00ffe7&stroke=00ffe7&strokeWidth=2&animation=fadeIn&desc=CSE%20Undergrad%20%7C%20UI%2FUX%20Designer%20%7C%20Cybersecurity%20%7C%20WordPress&descAlignY=75&descSize=15&descFontColor=aaaaaa" width="100%"/>
 
 <!-- TYPING SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=2800&pause=900&color=00FFE7&center=true&vCenter=true&multiline=false&width=600&lines=%5BNEXUS-OS%5D+Booting+operator+profile...;%F0%9F%9B%A1+Cybersecurity+Analyst+%7C+Pentester;%E2%9A%99%EF%B8%8F+Full-Stack+Developer+%7C+Systems+Coder;%E2%9C%A6+Graphic+Designer+%7C+Creative+Thinker;%F0%9F%93%8D+Based+in+Dhaka%2C+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9;%5BOK%5D+All+systems+operational+%E2%9C%93" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=2800&pause=900&color=00FFE7&center=true&vCenter=true&multiline=false&width=650&lines=%5BNEXUS-OS%5D+Booting+operator+profile...;Final+Year+CSE+Student+%40+AIUB;UI%2FUX+%26+Graphic+Designer;Cybersecurity+%26+Ethical+Hacking+Learner;WordPress+Developer+%26+Security+Specialist;Based+in+Dhaka%2C+Bangladesh;%5BOK%5D+All+systems+operational" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- PROFILE VIEWS + BADGES -->
-![Profile Views](https://komarev.com/ghpvc/?username=jannatulsadia&color=00ffe7&style=flat-square&label=PROFILE+VIEWS)
-[![GitHub followers](https://img.shields.io/github/followers/jannatulsadia?style=flat-square&color=00ffe7&labelColor=0d1117&label=Followers)](https://github.com/jannatulsadia)
-[![GitHub stars](https://img.shields.io/github/stars/jannatulsadia?style=flat-square&color=ffcc44&labelColor=0d1117&label=Total+Stars)](https://github.com/jannatulsadia)
+<img src="https://komarev.com/ghpvc/?username=jannatulsadia&color=00ffe7&style=flat-square&label=PROFILE+VIEWS" />
+<a href="https://github.com/jannatulsadia"><img src="https://img.shields.io/github/followers/jannatulsadia?style=flat-square&color=00ffe7&labelColor=0d1117&label=Followers" /></a>
+<a href="https://github.com/jannatulsadia"><img src="https://img.shields.io/github/stars/jannatulsadia?style=flat-square&color=ffcc44&labelColor=0d1117&label=Total+Stars" /></a>
 
 </div>
 
@@ -29,128 +29,150 @@
 class JannatulSadia:
     name       = "Jannatul Sadia"
     alias      = "jannatulsadia"
-    location   = "Dhaka, Bangladesh 🇧🇩"
-    pronouns   = "she / her"
+    location   = "Dhaka, Bangladesh"
+    university = "American International University of Bangladesh"
+    degree     = "B.Sc. in Computer Science & Engineering (CGPA: 3.61, Expected Jan 2027)"
 
     roles = [
-        "🛡️  Cybersecurity Analyst  — Pentesting, Recon, BurpSuite",
-        "⚙️  Developer             — Full-Stack, Systems, Scripting",
-        "✦   Graphic Designer      — Photoshop, Illustrator, Blender",
+        "UI/UX & Graphic Designer   -- Figma, Photoshop, Illustrator",
+        "Cybersecurity Enthusiast   -- VAPT, Burp Suite, Kali Linux",
+        "WordPress Developer        -- Development, Hardening, Malware Removal",
+        "Software Developer         -- Python, Java, C++, C#, PHP",
     ]
 
-    
+    def current_focus(self):
+        return "Building real-world projects & sharpening cybersecurity skills"
 ```
 
----
-
-## 🔴 Cybersecurity
-
-<div align="center">
-
-![BurpSuite](https://img.shields.io/badge/BurpSuite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-
-</div>
-
-## ⚙️ Languages & Development
-
-<div align="center">
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-</div>
-
-## ✦ Design & Creative
-
-<div align="center">
-
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Adobe XD](https://img.shields.io/badge/Adobe_XD-FF61F6?style=for-the-badge&logo=adobexd&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
-
 </div>
 
 ---
 
-## 📊 GitHub Stats
+<div align="center">
+
+## `< SKILLS />`
+
+</div>
 
 <div align="center">
 
+**Design**
+
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
+<img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
 
 <br/><br/>
 
+**Cybersecurity**
+
+<img src="https://img.shields.io/badge/BurpSuite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+
+<br/><br/>
+
+**Frontend & Backend**
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+
+<br/><br/>
+
+**Data Science & AI**
+
+<img src="https://img.shields.io/badge/Machine_Learning-0A66C2?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Data_Visualization-FF6F00?style=for-the-badge&logo=chartdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Web_Scraping-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+
+</div>
+
+---
+
+<div align="center">
+
+## `< CERTIFICATIONS />`
+
+</div>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Graphic_Designing-LEDP%2C_Rangpur_(2019--2020)-FF9A00?style=for-the-badge&logo=adobecreativecloud&logoColor=white" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Cybersecurity_%26_Ethical_Hacking-Arena_Web_Security%2C_Dhaka_(2025)-00ffe7?style=for-the-badge&logo=hackthebox&logoColor=black" />
+
+</div>
+
+---
+
+<div align="center">
+
+## `< EXPERIENCE />`
+
+</div>
+
+**Freelance Graphic Designer** — Fiverr & Freelance Projects
+Delivered graphic design projects for international clients.
+
+**WordPress Developer & Security Specialist** — Freelance / Project-Based
+Developed, customized, and maintained responsive WordPress websites; secured client sites through robust security protocols and WordPress malware removal.
+
+---
+
+<div align="center">
+
+## `< GITHUB STATS />`
+
 <img src="https://streak-stats.demolab.com?user=jannatulsadia&theme=dark&hide_border=true&background=0d1117&ring=00ffe7&fire=ff3366&currStreakLabel=00ffe7&sideLabels=aaaaaa&dates=555555&currStreakNum=ffffff&sideNums=ffffff" height="160"/>
 
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=jannatulsadia&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ffe7&icon_color=ff3366&text_color=aaaaaa&show_icons=true" width="80%" alt="Sadia's GitHub Stats"/>
+
 </div>
 
 ---
 
-## 📈 Contribution Graph
-
-
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jannatulsadia&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ffe7&icon_color=ff3366&text_color=aaaaaa&show_icons=true" width="80%" alt="Sadia's GitHub Stats"/>
-</div>
-
-
-
----
-
-## 🚀 Featured Projects
-
 <div align="center">
 
-| Project | Tech | Description |
-|---------|------|-------------|
-| [📁 job-portal-mvc](https://github.com/jannatulsadia/job-portal-mvc) | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) | A job portal built with MVC architecture |
-| [📁 Beans-Leaf-Disease-Classification](https://github.com/jannatulsadia/Beans-Leaf-Disease-Classification) | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | My GitHub profile README |
+## `< FEATURED PROJECTS />`
 
 </div>
 
-<!-- COMMENTED OUT — not loading due to API issue or private repo
-<a href="https://github.com/jannatulsadia/job-portal-mvc">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jannatulsadia&repo=job-portal-mvc&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ffe7&icon_color=ff3366&text_color=aaaaaa" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/jannatulsadia/jannatulsadia">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jannatulsadia&repo=jannatulsadia&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ffe7&icon_color=ff3366&text_color=aaaaaa" />
-</a>
--->
-
----
-
-<!-- COMMENTED OUT — trophy API not showing enough data yet, uncomment after more GitHub activity
-## 🏆 GitHub Trophies
-
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=jannatulsadia&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=6" width="100%"/>
+| Project | Tech Stack |
+|---|---|
+| Bus Ticket Management System | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| Library Management System | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| Job Portal System | ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| Cybersecurity Log Analyzer Dashboard | ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+| 2D Bus Simulation Game | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![OpenGL](https://img.shields.io/badge/-OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white) |
+| RentSure — House Rent Management UI/UX | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
+| DeepEye — Multimodal AI Content Detection | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ML](https://img.shields.io/badge/-Machine_Learning-0A66C2?style=flat-square&logo=scikitlearn&logoColor=white) |
+| Job Market Analytics | ![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white) |
 
 </div>
--->
 
 ---
 
-## 📫 Connect
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jannatul-sadia-1577811b0)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jannatulsadia)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jannatulsadia@gmail.com)
+## `< CONNECT />`
+
+<a href="https://www.linkedin.com/in/jannatul-sadia-1577811b0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/jannatulsadia"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:jannatulsadia0@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
@@ -160,6 +182,6 @@ class JannatulSadia:
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0a0a0a,50:1a1a2e,100:0a0a0a&fontColor=00ffe7&section=footer&reversal=false" width="100%"/>
 
-*`[ NEXUS-OS ] — All systems operational. Stay curious. Stay dangerous. 🔓 `*
+*`[ NEXUS-OS ] — All systems operational. Stay curious.`*
 
 </div>
