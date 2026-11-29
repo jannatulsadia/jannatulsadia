@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=Jannatul%20Sadia&fontSize=60&color=0:0a0a0a,50:1a1a2e,100:0a0a0a&fontColor=00ffe7&stroke=00ffe7&strokeWidth=2&animation=fadeIn&desc=CSE%20Undergrad%20%7C%20AI%2Fdata+Science%20%7C%20UI%2FUX%20Designer%20%7C%20Cybersecurity%20%7C%20WordPress&descAlignY=75&descSize=15&descFontColor=aaaaaa" width="100%"/>
 
 <!-- TYPING SVG -->
-<a href="https://git.io/typing-svg">
+<a href="https://pixabay.com/gifs/halloween-spooky-cat-cute-15592/">
   <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=2800&pause=900&color=00FFE7&center=true&vCenter=true&multiline=false&width=650&lines=%5BNEXUS-OS%5D+Booting+operator+profile...;AI%2Fdata+Science;UI%2FUX+%26+Graphic+Designer;Cybersecurity+%26+Ethical+Hacking+Learner;WordPress+Developer+%26+Security+Specialist;Based+in+Dhaka%2C+Bangladesh;%5BOK%5D+All+systems+operational" alt="Typing SVG" />
 </a>
 
