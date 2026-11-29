@@ -25,27 +25,31 @@
 
 </div>
 
-```python
-class JannatulSadia:
-    name       = "Jannatul Sadia"
-    alias      = "jannatulsadia"
-    location   = "Dhaka, Bangladesh"
-    university = "American International University of Bangladesh"
-    degree     = "B.Sc. in Computer Science & Engineering"
+<table>
+<tr>
+<td width="32%" align="center" valign="middle">
+  <img src="https://github.com/jannatulsadia.png" width="130" style="border-radius:50%" alt="Jannatul Sadia" />
+  <br/><br/>
+  <b>Jannatul Sadia</b><br/>
+  <code>@jannatulsadia</code><br/>
+  <sub>📍 Dhaka, Bangladesh</sub><br/>
+  <sub>🎓 B.Sc. in CSE, AIUB</sub>
+</td>
+<td width="68%" valign="top">
 
-    roles = [
-        "UI/UX & Graphic Designer   -- Figma, Photoshop, Illustrator",
-        "Cybersecurity Enthusiast   -- VAPT, Burp Suite, Kali Linux",
-        "WordPress Developer        -- Development, Hardening, Malware Removal",
-        "Software Developer         -- Python, Java, C++, C#, PHP",
-        "Data Science & AI          -- Machine Learning, Transfer Learning, Data Wrangling, Web Scraping, Data Visualization",
-    ]
+### 👋 Hello, World! I'm **Jannatul Sadia**
 
-    def current_focus(self):
-        return "Building real-world projects & sharpening cybersecurity skills"
-```
+A **Computer Science & Engineering** undergrad passionate about bridging **AI, Cybersecurity, and User-Centered Design** to build practical, secure, and impactful software.
 
-</div>
+- 🎨 **UI/UX & Graphic Design** — Crafting clean interfaces and visuals with Figma, Photoshop & Illustrator
+- 🛡️ **Cybersecurity** — Exploring VAPT, web security, Burp Suite & Kali Linux
+- 🤖 **Data Science & AI** — Working with Machine Learning, Transfer Learning, Data Wrangling & Visualization
+- 💻 **Software & Web Dev** — Building full-stack solutions using Python, C#, Java, C++, PHP & WordPress
+- 🎯 **Current Focus** — Building real-world projects & sharpening cybersecurity skills
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -132,10 +136,6 @@ Developed, customized, and maintained responsive WordPress websites; secured cli
 
 <div align="center">
 
-
-
-
-
 ## `< FEATURED PROJECTS />`
 
 </div>
@@ -152,6 +152,23 @@ Developed, customized, and maintained responsive WordPress websites; secured cli
 | RentSure — House Rent Management UI/UX | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 | DeepEye — Multimodal AI Content Detection | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ML](https://img.shields.io/badge/-Machine_Learning-0A66C2?style=flat-square&logo=scikitlearn&logoColor=white) |
 | Job Market Analytics | ![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white) |
+
+</div>
+
+---
+
+<!-- GITHUB STATS & STREAK -->
+<div align="center">
+
+## `< SYSTEM STATS />`
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jannatulsadia&show_icons=true&bg_color=0d1117&title_color=00ffe7&icon_color=00ffe7&text_color=ffffff&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jannatulsadia&layout=compact&bg_color=0d1117&title_color=00ffe7&text_color=ffffff&hide_border=true" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=jannatulsadia&background=0d1117&ring=00ffe7&fire=00ffe7&currStreakLabel=00ffe7&sideLabels=ffffff&dates=aaaaaa&currStreakNum=ffffff&sideNums=ffffff&hide_border=true" alt="GitHub Streak" />
+</p>
 
 </div>
 
