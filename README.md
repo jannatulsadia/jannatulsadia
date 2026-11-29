@@ -19,25 +19,6 @@
 
 ---
 
-<!-- AVATAR + INTRO CARD (Added from Esika's profile) -->
-<table>
-<tr>
-<td width="65%" valign="middle">
-  <h3>Hi! 👋 I'm Jannatul Sadia</h3>
-  <i>CSE Undergrad · AI/Data Science · UI/UX Designer · Cybersecurity Enthusiast</i>
-  <br/><br/>
-  <code>[STATUS] Building real-world projects & sharpening cybersecurity skills...</code>
-</td>
-<td width="35%" align="center" valign="middle">
-  <img src="https://github.com/jannatulsadia.png" width="85" style="border-radius:50%" alt="Jannatul Sadia" />
-  <br/><b>@jannatulsadia</b>
-  <br/><sub><i>Probably debugging something...</i></sub>
-</td>
-</tr>
-</table>
-
----
-
 <div align="center">
 
 ## `< ABOUT ME />`
@@ -151,6 +132,10 @@ Developed, customized, and maintained responsive WordPress websites; secured cli
 
 <div align="center">
 
+
+
+
+
 ## `< FEATURED PROJECTS />`
 
 </div>
@@ -167,48 +152,6 @@ Developed, customized, and maintained responsive WordPress websites; secured cli
 | RentSure — House Rent Management UI/UX | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 | DeepEye — Multimodal AI Content Detection | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ML](https://img.shields.io/badge/-Machine_Learning-0A66C2?style=flat-square&logo=scikitlearn&logoColor=white) |
 | Job Market Analytics | ![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white) |
-
-</div>
-
----
-
-<!-- GITHUB STATS & STREAK (Added from Esika's profile) -->
-<div align="center">
-
-## `< SYSTEM STATS />`
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jannatulsadia&show_icons=true&bg_color=0d1117&title_color=00ffe7&icon_color=00ffe7&text_color=ffffff&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jannatulsadia&layout=compact&bg_color=0d1117&title_color=00ffe7&text_color=ffffff&hide_border=true" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=jannatulsadia&background=0d1117&ring=00ffe7&fire=00ffe7&currStreakLabel=00ffe7&sideLabels=ffffff&dates=aaaaaa&currStreakNum=ffffff&sideNums=ffffff&hide_border=true" alt="GitHub Streak" />
-</p>
-
-</div>
-
----
-
-<!-- CUTIE VISITOR COUNTER (Added from Esika's profile) -->
-<div align="center">
-
-## `< VISITOR LOG />`
-
-<table>
-<tr>
-<td width="50%" valign="middle">
-
-```
-[NEXUS-OS] Intrusion detected :3
-Hehe~ another visitor has been caught.
-```
-
-</td>
-<td width="50%" align="center" valign="middle">
-  <img src="https://count.getloli.com/@jannatulsadia?theme=moebooru" alt="Visitor counter" />
-</td>
-</tr>
-</table>
 
 </div>
 
