@@ -1,7 +1,20 @@
 <div align="center">
 
-<!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=Jannatul%20Sadia&fontSize=60&color=0:0a0a0a,50:1a1a2e,100:0a0a0a&fontColor=00ffe7&stroke=00ffe7&strokeWidth=2&animation=fadeIn&desc=CSE%20Undergrad%20%7C%20AI%2Fdata+Science%20%7C%20UI%2FUX%20Designer%20%7C%20Cybersecurity%20%7C%20WordPress&descAlignY=75&descSize=15&descFontColor=aaaaaa" width="100%"/>
+<!-- ANIMATED HEADER + DESKTOP PET SIDE BY SIDE -->
+<table>
+<tr>
+<td width="78%" align="center" valign="middle">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=Jannatul%20Sadia&fontSize=60&color=0:0a0a0a,50:1a1a2e,100:0a0a0a&fontColor=00ffe7&stroke=00ffe7&strokeWidth=2&animation=fadeIn&desc=CSE%20Undergrad%20%7C%20AI%2Fdata+Science%20%7C%20UI%2FUX%20Designer%20%7C%20Cybersecurity%20%7C%20WordPress&descAlignY=75&descSize=15&descFontColor=aaaaaa" width="100%"/>
+</td>
+<td width="22%" align="center" valign="middle">
+  <a href="https://jannatulsadia.github.io/jannatulsadia/pet.html" target="_blank" title="Click to play with my desktop pet!">
+    <img src="./pet-preview.gif" width="140" alt="Play with me!" />
+    <br/>
+    <sub><b>✨ Play with me!</b></sub>
+  </a>
+</td>
+</tr>
+</table>
 
 <!-- TYPING SVG -->
 <a href="https://git.io/typing-svg">
