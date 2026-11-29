@@ -20,7 +20,13 @@
 ---
 
 <div align="center">
-
+<p align="center">
+  <a href="https://jannatulsadia.github.io/pixel-pet/" target="_blank">
+    <img src="./pet.gif" width="320" alt="My Pixel Pet" />
+  </a>
+  <br />
+  <sub>Click her to play or change outfits!</sub>
+</p>
 ## `< ABOUT ME />`
 
 </div>
